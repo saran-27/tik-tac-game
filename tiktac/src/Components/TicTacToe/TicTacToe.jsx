@@ -63,7 +63,7 @@ function TicTacToe() {
         {data.map((value, index) => (
           <div
             key={index}
-            className="boxes col-4 col-md-4 p-0"
+            className="boxes col-md-4 p-0"
             onClick={() => toggle(index)}
           >
             {value === "x" && <img src={cross_icon} alt="x" />}

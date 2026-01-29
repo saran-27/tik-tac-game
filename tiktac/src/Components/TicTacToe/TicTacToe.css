@@ -52,7 +52,7 @@ button:hover{
     box-shadow: 4px 7px 0px 0px #aa3030a8;
 }
 
-@media(max-width:768px){
+@media (max-width: 768px){
     .title{
         display: flex;
     justify-content: space-around;
@@ -66,18 +66,18 @@ button:hover{
     color: darkslategray;
     margin-top: 30px;
     }
-    .board {
+.board {
     width: 100%;
-    height: 70vh;
-    margin: 0;
+   height: 75vh;
+        margin: 0;
     gap: 0px;
 }
 .boxes {
-       width: 129px;
-    border-radius: 10px;
-    height: 157px;
-    cursor: pointer;
-    background: #d2272726;
-    box-shadow: 8px 16px 0px 0px #aa3030a8;
+           background: #d2272726;
+        border-radius: 10px;
+        box-shadow: 8px 16px 0 0 #aa3030a8;
+        cursor: pointer;
+               height: 151px;
+        width: 115px;
 }
 }
